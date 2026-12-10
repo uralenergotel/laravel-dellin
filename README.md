@@ -220,7 +220,4 @@ Delivery::fromArray([
 
 ### Use Case #3 — Predefined routes
 
-There are some predefined routes that will be merged with your routes. You may check them by running:
-<code>php artisan route:list</code>
-
-It exposes the same methods to HTTP routes. For more information check out the `src/` folder.
+Cities and streets of Dellin are searched through `/dellin/cities` and `/dellin/cities/{city}/streets`.

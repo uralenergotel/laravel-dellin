@@ -31,7 +31,6 @@ class DellinServiceProvider extends ServiceProvider
     public function boot(): void
     {
         $this->registerRoutes();
-        $this->loadTranslationsFrom(__DIR__ . '/../resources/lang', 'dellin');
         if ($this->app->runningInConsole()) {
             $this->publishes([
                 __DIR__ . '/../config/dellin.php' => config_path('dellin.php'),
